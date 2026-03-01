@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MiAppAlimentacion",
+    "slug": "mi-app-alimentacion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "com.anonymous.miappalimentacion"
+    }
+  }
+}
